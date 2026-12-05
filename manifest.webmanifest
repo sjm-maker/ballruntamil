@@ -1,0 +1,9 @@
+{
+  "name": "Tamil Ball Run \u2014 Uyir Ezhuthukkal",
+  "short_name": "Tamil Ball Run",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EBF4FA",
+  "theme_color": "#A8D5BA"
+}
