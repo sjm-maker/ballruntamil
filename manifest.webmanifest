@@ -1,9 +1,26 @@
 {
-  "name": "Tamil Ball Run \u2014 Uyir Ezhuthukkal",
+  "id": "./",
+  "name": "Tamil Ball Run \u2014 Uyir, Mei & Words",
   "short_name": "Tamil Ball Run",
+  "description": "Offline 3D Tamil alphabet and positive words ball run game for kids by Tokai Mile.",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#EBF4FA",
-  "theme_color": "#A8D5BA"
+  "theme_color": "#A8D5BA",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
